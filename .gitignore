@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets & large artifacts (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+
+# Model weights & logs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+runs/
+lightning_logs/
+wandb/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
