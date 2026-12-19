@@ -1,0 +1,79 @@
+Feature,Status,Reason
+Destination Port,Dropped,high-cardinality service/session identifier
+Flow Duration,Retained,|rho_y|=0.296
+Total Fwd Packets,Retained,|rho_y|=0.245
+Total Backward Packets,Retained,|rho_y|=0.069
+Total Length of Fwd Packets,Retained,|rho_y|=0.135
+Total Length of Bwd Packets,Retained,|rho_y|=0.168
+Fwd Packet Length Max,Retained,|rho_y|=0.159
+Fwd Packet Length Min,Retained,|rho_y|=0.274
+Fwd Packet Length Mean,Retained,|rho_y|=0.172
+Fwd Packet Length Std,Retained,|rho_y|=0.154
+Bwd Packet Length Max,Retained,|rho_y|=0.198
+Bwd Packet Length Min,Retained,|rho_y|=0.338
+Bwd Packet Length Mean,Retained,|rho_y|=0.192
+Bwd Packet Length Std,Retained,|rho_y|=0.375
+Flow Bytes/s,Retained,|rho_y|=0.156
+Flow Packets/s,Retained,|rho_y|=0.317
+Flow IAT Mean,Retained,|rho_y|=0.314
+Flow IAT Std,Retained,|rho_y|=0.342
+Flow IAT Max,Retained,|rho_y|=0.324
+Flow IAT Min,Retained,|rho_y|=0.084
+Fwd IAT Total,Retained,|rho_y|=0.306
+Fwd IAT Mean,Retained,|rho_y|=0.330
+Fwd IAT Std,Retained,|rho_y|=0.385
+Fwd IAT Max,Retained,|rho_y|=0.332
+Fwd IAT Min,Retained,|rho_y|=0.116
+Bwd IAT Total,Retained,|rho_y|=0.114
+Bwd IAT Mean,Retained,|rho_y|=0.124
+Bwd IAT Std,Retained,|rho_y|=0.242
+Bwd IAT Max,Retained,|rho_y|=0.124
+Bwd IAT Min,Retained,|rho_y|=0.092
+Fwd PSH Flags,Retained,|rho_y|=0.055
+Bwd PSH Flags,Dropped,zero variance
+Fwd URG Flags,Retained,|rho_y|=0.002
+Bwd URG Flags,Dropped,zero variance
+Fwd Header Length,Retained,|rho_y|=0.237
+Bwd Header Length,Retained,|rho_y|=0.077
+Fwd Packets/s,Retained,|rho_y|=0.312
+Bwd Packets/s,Retained,|rho_y|=0.282
+Min Packet Length,Retained,|rho_y|=0.274
+Max Packet Length,Retained,|rho_y|=0.217
+Packet Length Mean,Retained,|rho_y|=0.212
+Packet Length Std,Retained,|rho_y|=0.212
+Packet Length Variance,Retained,|rho_y|=0.212
+FIN Flag Count,Retained,|rho_y|=0.188
+SYN Flag Count,Retained,|rho_y|=0.055
+RST Flag Count,Retained,|rho_y|=0.006
+PSH Flag Count,Retained,|rho_y|=0.107
+ACK Flag Count,Retained,|rho_y|=0.171
+URG Flag Count,Retained,|rho_y|=0.108
+CWE Flag Count,Retained,|rho_y|=0.002
+ECE Flag Count,Retained,|rho_y|=0.006
+Down/Up Ratio,Retained,|rho_y|=0.104
+Average Packet Size,Retained,|rho_y|=0.203
+Avg Fwd Segment Size,Retained,|rho_y|=0.172
+Avg Bwd Segment Size,Retained,|rho_y|=0.192
+Fwd Header Length.1,Dropped,exact duplicate of Fwd Header Length
+Fwd Avg Bytes/Bulk,Dropped,zero variance
+Fwd Avg Packets/Bulk,Dropped,zero variance
+Fwd Avg Bulk Rate,Dropped,zero variance
+Bwd Avg Bytes/Bulk,Dropped,zero variance
+Bwd Avg Packets/Bulk,Dropped,zero variance
+Bwd Avg Bulk Rate,Dropped,zero variance
+Subflow Fwd Packets,Retained,|rho_y|=0.245
+Subflow Fwd Bytes,Retained,|rho_y|=0.135
+Subflow Bwd Packets,Retained,|rho_y|=0.069
+Subflow Bwd Bytes,Retained,|rho_y|=0.168
+Init_Win_bytes_forward,Retained,|rho_y|=0.195
+Init_Win_bytes_backward,Retained,|rho_y|=0.142
+act_data_pkt_fwd,Retained,|rho_y|=0.198
+min_seg_size_forward,Retained,|rho_y|=0.133
+Active Mean,Retained,|rho_y|=0.178
+Active Std,Retained,|rho_y|=0.113
+Active Max,Retained,|rho_y|=0.176
+Active Min,Retained,|rho_y|=0.179
+Idle Mean,Retained,|rho_y|=0.262
+Idle Std,Retained,|rho_y|=0.026
+Idle Max,Retained,|rho_y|=0.264
+Idle Min,Retained,|rho_y|=0.258
